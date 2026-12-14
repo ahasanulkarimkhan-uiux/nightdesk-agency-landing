@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 24" width="116" height="24" role="img" aria-label="Linden Court logo">
+  <path d="M12 2c7 3 9 11 0 20C3 13 5 5 12 2z" fill="#7A3E9D"/>
+  <path d="M12 7v13" stroke="#fff" stroke-width="1.6" fill="none"/>
+  <text x="26" y="16.5" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#3B1D4D">Linden Court</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 24" width="116" height="24" role="img" aria-label="Ashford Institute logo">
+  <path d="M3 3h18v11c0 4-4 7-9 8-5-1-9-4-9-8z" fill="#B3261E"/>
+  <path d="M7 10h10M7 14h10" stroke="#fff" stroke-width="1.8"/>
+  <text x="28" y="16" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#5A1410">ASHFORD</text>
+  <text x="28" y="23" font-family="Arial, Helvetica, sans-serif" font-size="5.5" font-weight="700" fill="#B3261E" letter-spacing="1.2">INSTITUTE</text>
+</svg>

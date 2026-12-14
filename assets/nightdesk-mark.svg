@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Nightdesk mark">
+  <defs>
+    <mask id="m"><rect width="64" height="64" fill="#fff"/><circle cx="40" cy="22" r="17" fill="#000"/></mask>
+  </defs>
+  <circle cx="30" cy="30" r="22" fill="#F47C52" mask="url(#m)"/>
+  <circle cx="48" cy="12" r="3" fill="#76A9FA"/>
+  <rect x="8" y="54" width="48" height="5" rx="2.5" fill="#76A9FA"/>
+</svg>
